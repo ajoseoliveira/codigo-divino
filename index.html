@@ -13,7 +13,11 @@
   .wrap{max-width:760px;margin:0 auto;padding:0 20px}
   /* Hero */
   .hero{background:var(--navy);color:#f1f5f9;padding:0 0 48px}
-  .hero img{width:100%;height:280px;object-fit:cover;display:block}
+  .hero-art{height:260px;background:radial-gradient(circle at 50% 30%,#2a4a7a 0%,#101c33 65%);display:flex;align-items:center;justify-content:center;padding:24px}
+  .book{width:220px;background:linear-gradient(160deg,#1d3a63,#0f1e38);border:2px solid var(--gold);border-radius:8px 16px 16px 8px;padding:28px 20px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+  .book .cross{font-size:34px;color:var(--gold2);line-height:1}
+  .book h3{color:#fff;font-size:24px;margin:12px 0 6px;letter-spacing:1px}
+  .book p{color:var(--gold2);font-size:12px;letter-spacing:2px;text-transform:uppercase}
   .hero .wrap{padding-top:32px}
   .eyebrow{display:inline-block;background:var(--gold);color:#1a1205;font-weight:800;font-size:12px;letter-spacing:1.5px;padding:7px 14px;border-radius:999px;margin-bottom:18px}
   .hero h1{color:#fff;font-size:38px;margin-bottom:14px}
@@ -58,7 +62,13 @@
 <body>
 
 <header class="hero">
-  <img src="assets/hero.jpg" alt="Biblia abierta con luz dorada">
+  <div class="hero-art">
+    <div class="book">
+      <div class="cross">✦</div>
+      <h3>CÓDIGO<br>DIVINO</h3>
+      <p>Estudio visual de la Biblia</p>
+    </div>
+  </div>
   <div class="wrap">
     <span class="eyebrow">ESTUDIO BÍBLICO EN ESPAÑOL</span>
     <h1>Comprende la Biblia <em>de Génesis a Apocalipsis</em>, versículo por versículo</h1>
