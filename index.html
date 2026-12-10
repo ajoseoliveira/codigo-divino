@@ -3,59 +3,144 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Código Divino — Estudio visual de la Biblia</title>
-<meta name="description" content="Un estudio visual y didáctico de la Biblia, de Génesis a Apocalipsis, versículo por versículo.">
+<title>Código Divino — Comprende la Biblia, versículo por versículo</title>
+<meta name="description" content="Un estudio visual y didáctico de la Biblia, de Génesis a Apocalipsis, versículo por versículo. Pago único de $6,90 y acceso inmediato.">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f172a;color:#f8fafc;line-height:1.6}
-  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
-  .badge{display:inline-block;background:#f59e0b;color:#111827;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;margin-bottom:16px}
-  h1{font-size:32px;line-height:1.2;margin-bottom:16px}
-  h2{font-size:22px;margin:32px 0 12px}
-  p{margin-bottom:12px;color:#cbd5e1}
-  .cta{display:block;text-align:center;background:#f59e0b;color:#111827;font-weight:800;font-size:18px;text-decoration:none;padding:16px;border-radius:12px;margin:24px 0}
-  .price{text-align:center;font-size:28px;font-weight:800;margin:8px 0}
-  .price small{display:block;font-size:14px;font-weight:400;color:#94a3b8}
-  .card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:20px;margin:16px 0}
-  ul{list-style:none}
-  li{padding:8px 0;border-bottom:1px solid #334155}
-  li:last-child{border-bottom:0}
-  .note{font-size:13px;color:#94a3b8;text-align:center;margin-top:24px}
+  :root{--navy:#101c33;--navy2:#16294a;--gold:#c98a1b;--gold2:#e8b64c;--cream:#fdf8ee;--ink:#1e293b;--muted:#64748b;--card:#ffffff}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.15}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  /* Hero */
+  .hero{background:var(--navy);color:#f1f5f9;padding:0 0 48px}
+  .hero img{width:100%;height:280px;object-fit:cover;display:block}
+  .hero .wrap{padding-top:32px}
+  .eyebrow{display:inline-block;background:var(--gold);color:#1a1205;font-weight:800;font-size:12px;letter-spacing:1.5px;padding:7px 14px;border-radius:999px;margin-bottom:18px}
+  .hero h1{color:#fff;font-size:38px;margin-bottom:14px}
+  .hero h1 em{color:var(--gold2);font-style:normal}
+  .hero p.lead{color:#cbd5e1;font-size:18px;margin-bottom:24px}
+  .cta{display:block;text-align:center;background:var(--gold);color:#1a1205;font-weight:900;font-size:18px;text-decoration:none;padding:18px 20px;border-radius:14px;margin:20px 0 10px;box-shadow:0 8px 24px rgba(201,138,27,.35)}
+  .cta small{display:block;font-weight:600;font-size:13px;margin-top:4px}
+  .price-line{text-align:center;color:#e2e8f0;font-size:15px}
+  .price-line b{color:var(--gold2);font-size:22px}
+  /* Sections */
+  section{padding:44px 0}
+  section h2{font-size:28px;margin-bottom:8px;text-align:center}
+  .sub{text-align:center;color:var(--muted);max-width:560px;margin:0 auto 28px}
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:600px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--card);border:1px solid #e7dfc8;border-radius:18px;padding:22px;box-shadow:0 4px 18px rgba(16,28,51,.06)}
+  .card h3{font-size:19px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold2);font-weight:800;margin-bottom:10px}
+  .check{color:var(--gold);font-weight:900;margin-right:6px}
+  ul.clean{list-style:none}
+  ul.clean li{padding:12px 0;border-bottom:1px solid #e7dfc8;font-size:16px}
+  ul.clean li:last-child{border-bottom:0}
+  /* Offer */
+  .offer{background:var(--navy);color:#f1f5f9;border-radius:24px;padding:32px 24px;text-align:center}
+  .offer h2{color:#fff}
+  .offer .old{color:#94a3b8;text-decoration:line-through;font-size:18px}
+  .offer .now{font-size:52px;font-weight:900;color:var(--gold2);line-height:1;margin:8px 0}
+  .offer p{color:#cbd5e1}
+  .offer .cta{margin-top:24px}
+  .offer .note{font-size:13px;color:#94a3b8;margin-top:14px}
+  /* FAQ */
+  details{background:#fff;border:1px solid #e7dfc8;border-radius:14px;padding:16px 18px;margin-bottom:10px}
+  summary{font-weight:700;cursor:pointer;color:var(--navy)}
+  details p{color:var(--muted);margin-top:8px;font-size:15px}
+  .sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #e7dfc8;padding:12px 16px;z-index:10}
+  .sticky a{display:block;text-align:center;background:var(--gold);color:#1a1205;font-weight:900;text-decoration:none;padding:14px;border-radius:12px}
+  body{padding-bottom:72px}
+  footer{padding:24px 0 40px;text-align:center;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <span class="badge">ESTUDIO BÍBLICO EN ESPAÑOL</span>
-  <h1>Código Divino</h1>
-  <p>¿Sientes que estudiar la Biblia es complicado o confuso? Un estudio visual y didáctico que revela las enseñanzas de la Biblia de una manera clara, organizada y accesible para todos, de Génesis a Apocalipsis, versículo por versículo.</p>
-  <a class="cta" href="CHECKOUT_URL_AQUI">QUIERO COMPRENDER LA BIBLIA</a>
 
-  <h2>Lo que recibes</h2>
-  <div class="card">
-    <ul>
-      <li>Estudio principal: Código Divino</li>
-      <li>Éxodo y Génesis explicados versículo por versículo</li>
-      <li>Levítico explicado versículo por versículo</li>
-      <li>30 días de oración — versículo del Pentateuco</li>
-      <li>170 bosquejos de Josué</li>
+<header class="hero">
+  <img src="assets/hero.jpg" alt="Biblia abierta con luz dorada">
+  <div class="wrap">
+    <span class="eyebrow">ESTUDIO BÍBLICO EN ESPAÑOL</span>
+    <h1>Comprende la Biblia <em>de Génesis a Apocalipsis</em>, versículo por versículo</h1>
+    <p class="lead">Un estudio visual y didáctico que explica las enseñanzas de la Biblia de forma clara, organizada y accesible — para que por fin entiendas lo que lees.</p>
+    <a class="cta" href="CHECKOUT_URL_AQUI">QUIERO COMPRENDER LA BIBLIA<small>Acceso inmediato · Pago único</small></a>
+    <p class="price-line">Hoy por solo <b>$6,90</b> · pago único</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>¿Te pasa esto al leer la Biblia?</h2>
+    <p class="sub">No eres el único. Muchas personas aman la Palabra, pero se sienten perdidas cuando intentan estudiarla solas.</p>
+    <div class="grid">
+      <div class="card"><h3>Lees, pero no entiendes</h3><p>Pasas los versículos y al final no sabes qué quisieron decir realmente.</p></div>
+      <div class="card"><h3>No sabes por dónde empezar</h3><p>Génesis, los Salmos, los Evangelios… sin un orden claro, es fácil rendirse.</p></div>
+      <div class="card"><h3>Te falta constancia</h3><p>Empiezas con ganas y a los pocos días el estudio queda abandonado.</p></div>
+      <div class="card"><h3>Quieres más que leer</h3><p>Quieres comprender, aplicar y crecer en tu fe día a día.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <h2>Lo que recibes con Código Divino</h2>
+    <p class="sub">Todo el material en un solo lugar, listo para estudiar a tu ritmo.</p>
+    <ul class="clean">
+      <li><span class="check">✓</span><strong>Estudio principal: Código Divino</strong> — de Génesis a Apocalipsis, versículo por versículo.</li>
+      <li><span class="check">✓</span><strong>Éxodo y Génesis explicados</strong> versículo por versículo.</li>
+      <li><span class="check">✓</span><strong>Levítico explicado</strong> versículo por versículo.</li>
+      <li><span class="check">✓</span><strong>30 días de oración</strong> — un versículo del Pentateuco por día.</li>
+      <li><span class="check">✓</span><strong>170 bosquejos de Josué</strong> para estudiar y enseñar.</li>
     </ul>
   </div>
+</section>
 
-  <h2>5 bonos exclusivos incluidos</h2>
-  <div class="card">
-    <ul>
-      <li>Devocionales de poder — 30 días para profundizar tu fe</li>
-      <li>Historias bíblicas para toda la familia</li>
-      <li>Los 10 Mandamientos — historia y aplicación espiritual</li>
-      <li>Los milagros de Jesús</li>
-      <li>Manual de interpretación bíblica para principiantes</li>
-    </ul>
+<section>
+  <div class="wrap">
+    <h2>Y además, 5 bonos exclusivos incluidos</h2>
+    <p class="sub">Sin costo adicional. Son tuyos junto con el estudio principal.</p>
+    <div class="grid">
+      <div class="card"><span class="num">1</span><h3>Devocionales de poder</h3><p>30 días para profundizar tu fe, un devocional por día.</p></div>
+      <div class="card"><span class="num">2</span><h3>Historias bíblicas para toda la familia</h3><p>Para leer y compartir en casa, con niños y adultos.</p></div>
+      <div class="card"><span class="num">3</span><h3>Los 10 Mandamientos</h3><p>Historia y aplicación espiritual, explicados con claridad.</p></div>
+      <div class="card"><span class="num">4</span><h3>Los milagros de Jesús</h3><p>Un recorrido por los milagros y su significado.</p></div>
+      <div class="card"><span class="num">5</span><h3>Manual de interpretación bíblica</h3><p>Para principiantes: aprende a interpretar la Biblia con confianza.</p></div>
+    </div>
   </div>
+</section>
 
-  <div class="price">$6,90 <small>pago único — acceso inmediato</small></div>
-  <a class="cta" href="CHECKOUT_URL_AQUI">QUIERO COMPRENDER LA BIBLIA</a>
-  <p class="note">Acceso de por vida. Perfecto para uso personal, en familia o en tu iglesia.</p>
-  <p class="note">Página en construcción — el botón de compra se activará con el enlace de checkout de Kiwify após o cadastro do produto.</p>
-</div>
+<section>
+  <div class="wrap">
+    <div class="offer">
+      <h2>Empieza hoy tu estudio</h2>
+      <p class="old">Acceso completo al estudio + 5 bonos</p>
+      <div class="now">$6,90</div>
+      <p>pago único · acceso inmediato · acceso de por vida</p>
+      <a class="cta" href="CHECKOUT_URL_AQUI">QUIERO COMPRENDER LA BIBLIA<small>Haz clic y completa tu compra en la página segura de pago</small></a>
+      <p class="note">Perfecto para uso personal, en familia o en tu iglesia.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <p class="sub"></p>
+    <details><summary>¿Cómo recibo el material?</summary><p>Después de confirmar tu pago, recibes acceso inmediato al área de miembros, donde están todos los archivos para descargar y estudiar.</p></details>
+    <details><summary>¿Necesito saber mucho de la Biblia para empezar?</summary><p>No. El estudio fue pensado para principiantes y para quienes ya leen la Biblia y quieren comprenderla mejor.</p></details>
+    <details><summary>¿Puedo estudiar a mi ritmo?</summary><p>Sí. El acceso es de por vida y puedes estudiar cuando quieras, en el orden que prefieras.</p></details>
+    <details><summary>¿En qué idioma está el material?</summary><p>Todo el contenido está en español.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Código Divino — Estudio visual de la Biblia en español.</p>
+    <p>Página en construcción — el botón de compra se activará con el enlace de checkout de Kiwify após o cadastro do produto.</p>
+  </div>
+</footer>
+
+<div class="sticky"><a href="CHECKOUT_URL_AQUI">QUIERO COMPRENDER LA BIBLIA — $6,90</a></div>
+
 </body>
 </html>
